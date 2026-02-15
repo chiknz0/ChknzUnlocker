@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chknz Unlocker | Extreme FPS</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #050505;
+            --card: #0f0f0f;
+            --accent: #00ffcc;
+            --accent-glow: rgba(0, 255, 204, 0.3);
+            --text: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, sans-serif; }
+        body { background: var(--bg); color: var(--text); overflow-x: hidden; scroll-behavior: smooth; }
+
+        /* --- Animations --- */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* --- Navigation --- */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; position: fixed; width: 100%; top: 0; z-index: 1000;
+            background: rgba(5, 5, 5, 0.9); border-bottom: 1px solid #1a1a1a;
+        }
+        .nav-logo { height: 45px; filter: drop-shadow(0 0 5px var(--accent)); }
+        .nav-links a { color: #888; text-decoration: none; font-weight: bold; transition: 0.3s; margin-left: 25px; }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+            text-align: center; background: radial-gradient(circle at center, #00221a 0%, #050505 80%);
+            padding: 20px;
+        }
+        .hero-img { 
+            width: 220px; animation: float 4s ease-in-out infinite; 
+            filter: drop-shadow(0 0 30px var(--accent-glow));
+        }
+        h1 { font-size: 5rem; font-weight: 900; letter-spacing: -3px; margin: 10px 0; }
+        h1 span { color: var(--accent); text-shadow: 0 0 20px var(--accent-glow); }
+        .hero p { font-size: 1.2rem; color: #aaa; max-width: 600px; margin-bottom: 30px; }
+
+        /* --- Buttons --- */
+        .btn {
+            display: inline-block; padding: 18px 50px; border-radius: 12px;
+            font-size: 1.2rem; font-weight: bold; text-decoration: none;
+            transition: 0.4s; cursor: pointer; border: none;
+        }
+        .btn-main { 
+            background: var(--accent); color: #000; 
+            box-shadow: 0 10px 30px var(--accent-glow); 
+        }
+        .btn-main:hover { transform: translateY(-5px) scale(1.05); box-shadow: 0 15px 40px var(--accent); }
+
+        /* --- Feature Cards --- */
+        .features { padding: 100px 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { 
+            background: var(--card); padding: 40px; border-radius: 25px; 
+            border: 1px solid #1a1a1a; transition: 0.4s;
+        }
+        .card:hover { border-color: var(--accent); transform: translateY(-10px); background: #151515; }
+        .card h3 { color: var(--accent); font-size: 1.5rem; margin-bottom: 15px; }
+        .card p { color: #888; line-height: 1.6; }
+
+        /* --- Footer --- */
+        footer { padding: 80px 10%; text-align: center; border-top: 1px solid #1a1a1a; }
+        .status { display: inline-block; padding: 5px 15px; border-radius: 20px; background: #00221a; color: var(--accent); font-size: 0.8rem; font-weight: bold; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="display: flex; align-items: center;">
+            <img src="https://i.postimg.cc/Kz3Y6084/New-Project-(41).png" class="nav-logo">
+            <span style="font-weight: 900; font-size: 1.4rem;">CHKNZ</span>
+        </div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#download">Support</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <img src="https://i.postimg.cc/Kz3Y6084/New-Project-(41).png" class="hero-img" data-aos="zoom-in">
+        <h1 data-aos="fade-up">CHKNZ <span>UNLOCKER</span></h1>
+        <p data-aos="fade-up" data-aos-delay="100">The fastest, cleanest, and most optimized FPS tool for Roblox. Designed for performance, built for gamers.</p>
+        <a href="https://uploadnow.io/f/7mDTp86" class="btn btn-main" data-aos="fade-up" data-aos-delay="200">DOWNLOAD NOW</a>
+    </header>
+
+    <section id="features" class="features">
+        <div class="card" data-aos="fade-right">
+            <h3>Unlimited FPS</h3>
+            <p>Bypass the 240Hz engine cap instantly. Reach 999+ FPS on compatible hardware with zero latency.</p>
+        </div>
+        <div class="card" data-aos="fade-up">
+            <h3>Zero Shadows</h3>
+            <p>Remove dynamic shadows with one click to boost visibility and significantly increase your frame rate.</p>
+        </div>
+        <div class="card" data-aos="fade-left">
+            <h3>No Admin</h3>
+            <p>Built as a standalone portable app. No installation required, no admin rights needed, no Python required.</p>
+        </div>
+    </section>
+
+    <footer id="download">
+        <div data-aos="fade-up">
+            <div class="status">● VERSION 1.0 - STABLE</div>
+            <h2>Get Started Today</h2>
+            <p style="color: #666; margin: 20px 0 40px;">Safe, Open, and Lightweight. Join 1,000+ users.</p>
+            <a href="PASTE_YOUR_LINK_HERE" class="btn btn-main">DOWNLOAD CHKNZ UNLOCKER</a>
+            <p style="margin-top: 40px; color: #333; font-size: 0.9rem;">&copy; 2026 Chknz Tools. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
